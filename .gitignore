@@ -1,0 +1,7 @@
+venv/
+.venv/
+env/
+__pycache__/
+.env
+response.mp3
+recorded_audio.wav
